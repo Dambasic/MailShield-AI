@@ -185,9 +185,14 @@ Spam / Ham Prediction
 Add screenshots of:
 
 - Landing Page
-- Email Prediction Page
+  <img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/9077553f-bc91-4eb1-a675-668f186f6a19" />
+
 - Spam Detection Result
+  <img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/2524c27b-99c1-4ee4-9883-a2737b5f11c3" />
+
 - Ham Detection Result
+  <img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/e18ba078-408c-4865-9700-cc834091e759" />
+
 
 ---
 
